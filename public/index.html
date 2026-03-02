@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bet Cantada - Slot Machine</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="lights-bg"></div>
+
+  <div class="machine">
+
+    <div class="machine-top">
+      <div class="marquee">
+        <span class="marquee-light"></span>
+        <span class="marquee-light"></span>
+        <span class="marquee-light"></span>
+        <h1 class="title">BET CANTADA</h1>
+        <span class="marquee-light"></span>
+        <span class="marquee-light"></span>
+        <span class="marquee-light"></span>
+      </div>
+      <p class="subtitle">Puxe a alavanca do amor!</p>
+    </div>
+
+    <div class="machine-body">
+
+      <div class="reels-frame">
+        <div class="reel-window">
+          <div class="reel" id="reel1">
+            <div class="reel-strip">
+              <span>💖</span><span>🔥</span><span>💎</span>
+              <span>🍒</span><span>⭐</span><span>💘</span>
+              <span>🎰</span><span>💕</span><span>🌹</span>
+            </div>
+          </div>
+        </div>
+        <div class="reel-divider"></div>
+        <div class="reel-window">
+          <div class="reel" id="reel2">
+            <div class="reel-strip">
+              <span>🔥</span><span>💘</span><span>⭐</span>
+              <span>💖</span><span>🍒</span><span>💎</span>
+              <span>💕</span><span>🎰</span><span>🌹</span>
+            </div>
+          </div>
+        </div>
+        <div class="reel-divider"></div>
+        <div class="reel-window">
+          <div class="reel" id="reel3">
+            <div class="reel-strip">
+              <span>💎</span><span>⭐</span><span>💖</span>
+              <span>🔥</span><span>💘</span><span>🍒</span>
+              <span>🌹</span><span>💕</span><span>🎰</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="display-screen" id="displayScreen">
+        <div class="screen-scanline"></div>
+        <p id="cantadaText" class="cantada-text">Clique em GIRAR para tentar a sorte...</p>
+      </div>
+
+      <div class="controls">
+        <button class="btn-spin" id="btnSpin" onclick="girar()">
+          <span class="btn-spin-icon">🎰</span>
+          <span class="btn-spin-label">GIRAR</span>
+        </button>
+      </div>
+
+      <div class="response-area" id="responseArea">
+        <button class="btn-response btn-sim" onclick="responder(true)">
+          <span>Sim</span> 💖
+        </button>
+        <button class="btn-response btn-nao" onclick="responder(false)">
+          <span>Não</span> 😢
+        </button>
+      </div>
+
+      <div id="respostaFinal" class="resposta-final"></div>
+
+    </div>
+
+    <div class="machine-base">
+      <div class="coin-tray"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
